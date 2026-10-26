@@ -242,12 +242,14 @@ window.ENGINE_PARAMS = {
   "meta": {
     "name": "mBOLDen Benefits-Cliff Engine parameters",
     "compiled": "2026-07-06",
+    "refreshed": "2026-10-14 (scheduled October 2026 parameter refresh: FFY2027 CalFresh COLA, FFY2027 CalWORKs IRT, FY2027 FMRs; FTB TY2026 still pending); 2026-10-26: CalWORKs MAP updated to ACL 26-66 (Oct 1, 2026)",
     "vintage": {
-      "calfresh": "FFY2026 (Oct 1, 2025 - Sep 30, 2026)",
+      "calfresh": "FFY2027 (Oct 1, 2026 - Sep 30, 2027)",
       "medical": "2026 FPLs (MAGI groups effective Jan 1, 2026)",
-      "calworks": "MAP eff. Oct 1, 2024 (current); MBSAC eff. Jul 1, 2026",
+      "calworks": "MAP eff. Oct 1, 2026 (ACL 26-66, +1.8%); MBSAC eff. Jul 1, 2026; IRT FFY2027 (ACL 26-62)",
       "federalTax": "TY2025 default; TY2026 supported",
       "caTax": "TY2025 (TY2026 unpublished as of compile date - ca2026Provisional)",
+      "section8FMR": "FY2027 FMRs eff. Oct 1, 2026 (FR Doc. 2026-17891)",
       "section8": "HOTMA income rules (mandatory since Jul 1, 2025) + pre-HOTMA deductions (default until Jan 1, 2027)"
     },
     "citations": "Every block carries a `_source` key. Full citation detail: phase1-parameters-2026.md and research/*.md in this folder."
@@ -262,27 +264,27 @@ window.ENGINE_PARAMS = {
   },
 
   "calfresh": {
-    "_source": "USDA FNS FY2026 COLA memo (Aug 14, 2025); CDSS ACIN I-46-25; 7 CFR 273.9, 273.10; ACL 23-60 (MCE + GI); FNS OBBBA memo (Sep 4, 2025)",
-    "maxAllotment": [298, 546, 785, 994, 1183, 1421, 1571, 1789],
-    "maxAllotmentIncrement": 218,
-    "netLimit100": [1305, 1763, 2221, 2680, 3138, 3596, 4055, 4513],
-    "netLimit100Increment": 459,
-    "grossLimit130": [1696, 2292, 2888, 3483, 4079, 4675, 5271, 5867],
-    "grossLimit130Increment": 596,
-    "mceGrossLimit200": [2610, 3526, 4442, 5360, 6276, 7192, 8110, 9026],
-    "mceGrossLimit200Increment": 918,
-    "standardDeduction": {"1": 209, "2": 209, "3": 209, "4": 223, "5": 261, "6plus": 299},
+    "_source": "USDA FNA FY2027 COLA memo (Aug 21, 2026; FNA COLA page upd. Oct 13, 2026); CDSS ACIN I-40-26 (Sep 10, 2026) Attachment I incl. 200% MCE/BBCE table, CA SUA/LUA/TUA; 7 CFR 273.9, 273.10; ACL 23-60 (MCE + GI); FNS OBBBA memo (Sep 4, 2025). Prior vintage FFY2026: ACIN I-46-25 (archived research/archive-2026-07/)",
+    "maxAllotment": [306, 562, 808, 1023, 1217, 1463, 1616, 1841],
+    "maxAllotmentIncrement": 225,
+    "netLimit100": [1330, 1804, 2277, 2750, 3224, 3697, 4170, 4644],
+    "netLimit100Increment": 474,
+    "grossLimit130": [1729, 2345, 2960, 3575, 4191, 4806, 5421, 6037],
+    "grossLimit130Increment": 616,
+    "mceGrossLimit200": [2660, 3608, 4554, 5500, 6448, 7394, 8340, 9288],
+    "mceGrossLimit200Increment": 948,
+    "standardDeduction": {"1": 217, "2": 217, "3": 217, "4": 229, "5": 268, "6plus": 308},
     "earnedIncomeDeductionRate": 0.20,
-    "shelterCapNonElderly": 744,
-    "homelessShelterAllowance": 198.99,
-    "sua": 663,
-    "lua": 170,
-    "tua": 20,
+    "shelterCapNonElderly": 769,
+    "homelessShelterAllowance": 205.66,
+    "sua": 686,
+    "lua": 176,
+    "tua": 21,
     "medicalDeductionThreshold": 35,
     "benefitReductionRate": 0.30,
-    "minBenefit1and2": 24,
+    "minBenefit1and2": 25,
     "resourceLimitStandard": 3000,
-    "resourceLimitElderlyDisabled": 4500,
+    "resourceLimitElderlyDisabled": 4750,
     "notes": "MCE (CA BBCE) households: 200% FPL gross screen, no resource test, no separate net-income eligibility test (benefit formula still binds). Non-MCE (sanctioned member; elderly/disabled over 200%): 130% gross + 100% net + resource tests. Rounding: engine computes benefit = floor(maxAllotment - 0.3*netIncome) per 7 CFR 273.10(e)(2)(ii)(A) state option."
   },
 
@@ -328,18 +330,18 @@ window.ENGINE_PARAMS = {
   },
 
   "calworks": {
-    "_source": "ACL 24-55 (MAP eff. Oct 1, 2024 - CURRENT as of Jul 2026; no 2025 increase occurred per LAO); ACL 26-39 (MBSAC eff. Jul 1, 2026); ACL 21-130 ($600 EID + 50%); ACL 25-61 (IRT); ACL 25-65 (resources); ACL 24-09 + WIC 11157(e) (GI exempt); scheduled +1.8% MAP ~Oct 1, 2026 (2026-27 budget, ACL pending)",
+    "_source": "ACL 26-66 (MAP eff. Oct 1, 2026: +1.8% per AB 152, Ch. 26, Stats. 2026; replaces the ACL 24-55 Oct 2024 schedule); ACL 26-39 (MBSAC eff. Jul 1, 2026); ACL 21-130 ($600 EID + 50%); ACL 25-61 (IRT); ACL 25-65 (resources); ACL 24-09 + WIC 11157(e) (GI exempt); ACL 26-62 (FFY2027 IRT, eff. Oct 1, 2026); ACL 26-56 (resource limit $13,003/$19,505 eff. Jan 1, 2027 - scheduled, not yet applied)",
     "map": {
       "r1": {
-        "exempt":    [809, 1039, 1314, 1579, 1850, 2123, 2395, 2669, 2939, 3215],
-        "nonExempt": [734, 930, 1175, 1416, 1659, 1902, 2145, 2389, 2631, 2876]
+        "exempt":    [824, 1058, 1338, 1607, 1883, 2161, 2438, 2717, 2992, 3273],
+        "nonExempt": [747, 947, 1196, 1441, 1689, 1936, 2184, 2432, 2678, 2928]
       },
       "r2": {
-        "exempt":    [770, 987, 1248, 1498, 1758, 2018, 2274, 2537, 2791, 3054],
-        "nonExempt": [695, 884, 1115, 1346, 1578, 1808, 2039, 2271, 2501, 2731]
+        "exempt":    [784, 1005, 1270, 1525, 1790, 2054, 2315, 2583, 2841, 3109],
+        "nonExempt": [708, 900, 1135, 1370, 1606, 1841, 2076, 2312, 2546, 2780]
       }
     },
-    "mapIncrease2026": {"factor": 1.018, "effectiveApprox": "2026-10-01", "status": "enacted, ACL pending"},
+    "mapIncrease2026": {"factor": 1.018, "effectiveApprox": "2026-10-01", "status": "applied 2026-10-26: map{} holds the published ACL 26-66 tables; factor kept for reference only (do not also apply)", "source": "ACL 26-66 (Oct 1, 2026)", "engineApplies": false},
     "mbsac": {
       "r1": [963, 1581, 1960, 2325, 2653, 2983, 3280, 3569, 3872, 4202],
       "r2": [914, 1501, 1859, 2211, 2529, 2839, 3110, 3397, 3671, 3997],
@@ -350,10 +352,12 @@ window.ENGINE_PARAMS = {
     "remainderDisregardRate": 0.50,
     "childSupportDisregard1": 100,
     "childSupportDisregard2plus": 200,
-    "irtTier1Base": 1222,
-    "irtTier2": [1696, 2292, 2888, 3483, 4079, 4675, 5271, 5867],
+    "irtTier1Base": 1252,
+    "irtTier2": [1729, 2345, 2960, 3575, 4191, 4806, 5421, 6037],
+    "irtTier2Increment": 616,
     "resourceLimit": 12552,
     "resourceLimitElderlyDisabled": 18829,
+    "resourceLimitScheduled": {"effective": "2027-01-01", "standard": 13003, "elderlyDisabled": 19505, "source": "ACL 26-56"},
     "vehicleEquityExclusion": 33626,
     "minGrantPayment": 10,
     "notes": "Grant = MAP(region, exemptStatus, AU size) - NNI; NNI = countable unearned + 0.5*max(0, earned - 600). Recipient rules modeled (steady state). GI payments (program-based unconditional cash, any funding source) exempt as income AND resources per WIC 11157(e)/ACL 24-09. Mixed-status deeming approximated via MBSAC differential (MPP 44-133.2) - flagged approximate."
@@ -417,7 +421,7 @@ window.ENGINE_PARAMS = {
   },
 
   "section8": {
-    "_source": "24 CFR 5.609/5.611/5.628/5.630/982.503/982.505 (eCFR, post-HOTMA); PIH 2024-38 (income rules live Jul 1, 2025); PIH 2026-15 (deductions Jan 1, 2027); HUDUSER CY2026 indexed values; HUD PD&R GI FAQ Sept 2023; FY2026 FMR Schedule",
+    "_source": "24 CFR 5.609/5.611/5.628/5.630/982.503/982.505 (eCFR, post-HOTMA); PIH 2024-38 (income rules live Jul 1, 2025); PIH 2026-15 (deductions Jan 1, 2027); HUDUSER CY2026 indexed values; HUD PD&R GI FAQ Sept 2023; FY2027 FMR Schedule (huduser.gov FY2027_FMR_Schedule.pdf; FR Doc. 2026-17891, eff. Oct 1, 2026); FY2026 retained for reference",
     "ttpAdjustedRate": 0.30,
     "ttpGrossRate": 0.10,
     "minRentDefault": 50,
@@ -427,6 +431,10 @@ window.ENGINE_PARAMS = {
     },
     "hotmaDeductionsMandatory": "2027-01-01",
     "assetCapCY2026": 105574,
+    "fy2027FMR": {
+      "sanJose": {"0br": 2458, "1br": 2778, "2br": 3272, "3br": 4396, "4br": 4688, "_note": "mandatory-SAFMR HMFA; metro figures are anchors, actual standards are ZIP-level. FY2027 metro FMR fell ~6% vs FY2026"},
+      "fresno": {"0br": 1354, "1br": 1363, "2br": 1685, "3br": 2333, "4br": 2671}
+    },
     "fy2026FMR": {
       "sanJose": {"0br": 2621, "1br": 2982, "2br": 3483, "3br": 4602, "4br": 5010, "_note": "mandatory-SAFMR HMFA; metro figures are anchors, actual standards are ZIP-level"},
       "fresno": {"0br": 1347, "1br": 1355, "2br": 1664, "3br": 2314, "4br": 2660}
@@ -8233,13 +8241,12 @@ window.EngineAdapter = (function () {
       { id: "ca-inland-empire", name: "Inland Empire", example: "Riverside, San Bernardino", housingMult: 1.15, otherMult: 1.02, incomeMult: 1.15, calworksRegion: 2 },
     ];
 
-    // CalWORKs Maximum Aid Payment (MAP), NON-EXEMPT — effective Oct 1, 2024 and
-    // still current (CDSS ACL 24-55; LAO confirms no 2025-26 increase; +1.8% enacted
-    // for ~Oct 2026, ACL pending). REFERENCE ONLY — grant math now runs through the
+    // CalWORKs Maximum Aid Payment (MAP), NON-EXEMPT — effective Oct 1, 2026
+    // (CDSS ACL 26-66; +1.8% per AB 152). REFERENCE ONLY — grant math now runs through the
     // embedded engine (EngineAdapter.calworks), which also holds the exempt tables.
     const CALWORKS_MAP = {
-      1: { 1: 734, 2: 930, 3: 1175, 4: 1416, 5: 1659, 6: 1902, 7: 2145, 8: 2389 },
-      2: { 1: 695, 2: 884, 3: 1115, 4: 1346, 5: 1578, 6: 1808, 7: 2039, 8: 2271 },
+      1: { 1: 747, 2: 947, 3: 1196, 4: 1441, 5: 1689, 6: 1936, 7: 2184, 8: 2432 },
+      2: { 1: 708, 2: 900, 3: 1135, 4: 1370, 5: 1606, 6: 1841, 7: 2076, 8: 2312 },
     };
 
     // CalEITC maximum credits by qualifying children (TY2025, FTB: $302/$2,016/$3,339/$3,756)
@@ -8299,9 +8306,9 @@ window.EngineAdapter = (function () {
       const underFiveChildren = (childrenAges || []).filter(a => a < 5).length;
       const isElderly = (adultsOver65 || 0) > 0;
 
-      // CalFresh via the embedded verified engine — FFY2026 values (USDA FNS FY2026
-      // COLA memo; CDSS ACIN I-46-25): allotments, $209–$299 standard deductions,
-      // CA SUA $663, $744 shelter cap. CA MCE/BBCE 200% FPL gross screen (ACL 23-60);
+      // CalFresh via the embedded verified engine — FFY2027 values (USDA FNA FY2027
+      // COLA memo; CDSS ACIN I-40-26): allotments, $217–$308 standard deductions,
+      // CA SUA $686, $769 shelter cap. CA MCE/BBCE 200% FPL gross screen (ACL 23-60);
       // elderly/disabled over 200% fall back to the net test (7 CFR 273.9(a)(2));
       // ineligible-member income proration per 7 CFR 273.11(c).
       const earnedIncomeForSnap = incomeSource === "retirement" ? 0 : incomeSource === "mixed" ? income * 0.5 : income;
@@ -8473,9 +8480,9 @@ window.EngineAdapter = (function () {
       // CalWORKs: CA's TANF — higher grants, broader eligibility
       // Eligibility: families with children, income below MBSAC (~75-80% FPL for CA, more generous than federal 50%)
       // CA does not exclude based on immigration status for children; parents need legal status or meet exemptions
-      // CalWORKs via the embedded verified engine — MAP per ACL 24-55 (Oct 2024,
-      // CURRENT: the previously assumed July 2025 +5% increase never occurred; LAO
-      // confirms no 2025-26 grant increase). Grant = MAP − Net Nonexempt Income with
+      // CalWORKs via the embedded verified engine — MAP per ACL 26-66 (Oct 1, 2026,
+      // +1.8% per AB 152; the previously assumed July 2025 +5% increase never
+      // occurred). Grant = MAP − Net Nonexempt Income with
       // the $600 + 50% earned income disregard (ACL 21-130) — benefits taper to exit
       // around 2×MAP+$600 instead of a hard stop at 75% FPL. Mixed-status families:
       // citizen children form a child-only AU with parental income deemed after
@@ -9083,7 +9090,7 @@ ${tradeoffRows ? `<h2>Tradeoffs This Family Was Forced to Make</h2><table><thead
 ${skippedList ? `<h2>Policies That Did Not Directly Affect This Household</h2><ul style="padding-left:20px;font-size:12.5px;">${skippedList}</ul>` : ''}
 <div class="footer">
   <strong>The Safety Net Simulator</strong> \u2014 mBOLDen Change &middot; <a href="https://www.mboldenchange.org/" style="color:#0091AD;">mboldenchange.org</a><br/>
-  Data current as of July 2026 (v3.2, engine-verified). Sources: CBO, USDA-FNS, CMS, IRS, FTB, CDSS, KFF, ITEP. Cut percentages are modeled estimates; actual impacts vary by state. Stability scores are illustrative, not predictive.<br/>
+  Data current as of October 2026 (v3.2, engine-verified). Sources: CBO, USDA-FNS, CMS, IRS, FTB, CDSS, KFF, ITEP. Cut percentages are modeled estimates; actual impacts vary by state. Stability scores are illustrative, not predictive.<br/>
   <em>For use in advocacy and education. This is not a predictive tool or benefits calculator.</em>
 </div>
 </body></html>`;
@@ -11097,7 +11104,7 @@ ${skippedList ? `<h2>Policies That Did Not Directly Affect This Household</h2><u
           <div className="v2-section v2-section-cream">
             <div className="v2-section-inner">
           <div className="mb-3 text-center">
-            <p className="text-xs" style={{color: '#0091AD'}}>Data current as of July 2026 (v3.2 — CalFresh, CalWORKs, CalEITC/YCTC, and FPL values computed by the embedded verified engine). Sources include CBO supplemental analysis of H.R. 1, USDA-FNS FY2026 COLA memo, CDSS ACL 24-55 / ACIN I-46-25, FTB 2025 Form 3514, CMS, IRS, KFF, and ITEP.</p>
+            <p className="text-xs" style={{color: '#0091AD'}}>Data current as of October 2026 (v3.2 — CalFresh, CalWORKs, CalEITC/YCTC, and FPL values computed by the embedded verified engine). Sources include CBO supplemental analysis of H.R. 1, USDA-FNS FY2027 COLA memo, CDSS ACL 26-66 / ACIN I-40-26, FTB 2025 Form 3514, CMS, IRS, KFF, and ITEP.</p>
           </div>
 
           {(() => {
@@ -11116,7 +11123,7 @@ ${skippedList ? `<h2>Policies That Did Not Directly Affect This Household</h2><u
                     </div>
                     <div>
                       <p className="font-semibold text-gray-700 mb-1">SNAP benefits</p>
-                      <p>Calculated by the embedded verified engine using federal fiscal year 2026 USDA-FNS parameters (effective Oct 1, 2025): maximum allotments ($785 for 3-person, $546 for 2-person, $1,183 for 5-person), standard deductions ($209 for 1\–3 person households, $261 for 5), the 20% earned income deduction, dependent care deduction (actual childcare costs), the elderly/disabled medical expense deduction (costs over $35/month), and the excess shelter deduction (capped at $744 for non-elderly; uncapped for elderly/disabled). The Standard Utility Allowance is California's: $663/month (CDSS ACIN I-46-25) \— applied in all modes, including national regions (see Household profiles). For households with ineligible members, the engine excludes those members and counts all but their pro-rata share of income, per 7 CFR 273.11(c). Rounding may differ from county administration; amounts are engine calculations, not case determinations. Sources: USDA-FNS FY2026 Cost-of-Living Adjustments memo; CDSS ACIN I-46-25; 7 CFR 273.9\–273.11.</p>
+                      <p>Calculated by the embedded verified engine using federal fiscal year 2027 USDA-FNS parameters (effective Oct 1, 2026): maximum allotments ($808 for 3-person, $562 for 2-person, $1,217 for 5-person), standard deductions ($217 for 1\–3 person households, $268 for 5), the 20% earned income deduction, dependent care deduction (actual childcare costs), the elderly/disabled medical expense deduction (costs over $35/month), and the excess shelter deduction (capped at $769 for non-elderly; uncapped for elderly/disabled). The Standard Utility Allowance is California's: $686/month (CDSS ACIN I-40-26) \— applied in all modes, including national regions (see Household profiles). For households with ineligible members, the engine excludes those members and counts all but their pro-rata share of income, per 7 CFR 273.11(c). Rounding may differ from county administration; amounts are engine calculations, not case determinations. Sources: USDA-FNS FY2027 Cost-of-Living Adjustments memo; CDSS ACIN I-40-26; 7 CFR 273.9\–273.11.</p>
                     </div>
                     <div>
                       <p className="font-semibold text-gray-700 mb-1">Tax credits (CTC / EITC)</p>
@@ -11160,7 +11167,7 @@ ${skippedList ? `<h2>Policies That Did Not Directly Affect This Household</h2><u
                     </div>
                     <div>
                       <p className="font-semibold text-gray-700 mb-1">California state programs</p>
-                      <p>CalWORKs Maximum Aid Payment levels per CDSS ACL 24-55 (effective October 1, 2024 \— the current schedule; no 2025 increase occurred, and the +1.8% increase enacted in the 2026-27 budget takes effect ~October 2026, implementing ACL pending). Grants equal MAP minus countable income after the $600 + 50% earned income disregard (ACL 21-130); child-only grants for citizen children of excluded parents use an MBSAC-differential deeming approximation (MPP 44-133.2) and are labeled as estimates \— county practices vary. Medi-Cal expansion per SB 75 (children, 2016), AB 133 (50+, 2022), SB 184 (all ages, Jan 2024); Medi-Cal income thresholds are computed as annual FPL \÷ 12 rather than DHCS's chart-rounded monthly values (maximum deviation under $3/month, always on the stricter side). CalEITC and YCTC per FTB 2025 tax year guidance: CalEITC amounts come from the official FTB Form 3514 lookup table (income limit $32,900; maximum credits $302/$2,016/$3,339/$3,756 by number of children); YCTC provides up to $1,189 per return for a qualifying child under 6, phasing out at $21.71 per $100 of earned income above $27,425; ITIN filers eligible per AB 1876 (2020). CARE/FERA income limits per CPUC 2025-2026 schedule; CARE provides approximately 32.5% discount on electric and 20% on gas. California Universal Meals Program (AB 130, 2021) provides free breakfast and lunch to all TK-12 public school students regardless of income or immigration status. CAPI payment standards per CDSS January 2025 schedule.</p>
+                      <p>CalWORKs Maximum Aid Payment levels per CDSS ACL 26-66 (effective October 1, 2026, a 1.8% increase under AB 152). Grants equal MAP minus countable income after the $600 + 50% earned income disregard (ACL 21-130); child-only grants for citizen children of excluded parents use an MBSAC-differential deeming approximation (MPP 44-133.2) and are labeled as estimates \— county practices vary. Medi-Cal expansion per SB 75 (children, 2016), AB 133 (50+, 2022), SB 184 (all ages, Jan 2024); Medi-Cal income thresholds are computed as annual FPL \÷ 12 rather than DHCS's chart-rounded monthly values (maximum deviation under $3/month, always on the stricter side). CalEITC and YCTC per FTB 2025 tax year guidance: CalEITC amounts come from the official FTB Form 3514 lookup table (income limit $32,900; maximum credits $302/$2,016/$3,339/$3,756 by number of children); YCTC provides up to $1,189 per return for a qualifying child under 6, phasing out at $21.71 per $100 of earned income above $27,425; ITIN filers eligible per AB 1876 (2020). CARE/FERA income limits per CPUC 2025-2026 schedule; CARE provides approximately 32.5% discount on electric and 20% on gas. California Universal Meals Program (AB 130, 2021) provides free breakfast and lunch to all TK-12 public school students regardless of income or immigration status. CAPI payment standards per CDSS January 2025 schedule.</p>
                       <p className="mt-1"><strong>Medi-Cal enrollment freeze:</strong> Per 2025-26 budget trailer bill language, effective January 1, 2026, new full-scope Medi-Cal enrollment for undocumented adults age 19 and older was frozen. Children under 19 and pregnant individuals can still enroll regardless of immigration status. Existing adult enrollees retain full-scope coverage if they complete annual renewal but face new cost-sharing ($30/month starting July 2027) and loss of dental benefits (July 2026). All undocumented adults — including those who did not enroll before the freeze — remain eligible for restricted-scope (emergency) Medi-Cal, which covers ER visits, labor and delivery, and emergency dental; this is initiated retroactively by hospital billing departments. The simulator asks users to specify the family's enrollment status (whole family enrolled, children only, or no one enrolled) when the California toggle is active for undocumented or mixed-status households. Sources: DHCS, CDSS, FTB, CPUC, CDE, California Budget Center, BLS OEWS.</p>
                       <p className="mt-1">When the California toggle is active, preset household incomes are adjusted upward by a sub-region-specific multiplier reflecting higher California wages. Documented workers receive the full regional multiplier (10\u201330%), derived from BLS Occupational Employment and Wage Statistics (May 2024) comparing California metro-area wages to national medians. Undocumented and mixed-status workers receive 50% of the regional wage premium: market forces (cost of living, competition for labor in tight markets) push wages up even in cash-pay arrangements, but wage theft, sub-minimum-wage pay, and inability to file labor complaints mean these workers capture only a fraction of the documented wage premium. For example, Bay Area documented workers receive the full 30% premium while undocumented/mixed-status workers receive a 15% premium. This ensures the Ramirez and Chen families remain representative of the approximately 900,000 Bay Area households and 3.6 million statewide households that qualify for CalEITC (CalEITC Coalition, 2024). Custom household incomes are not adjusted.</p>
                     </div>
