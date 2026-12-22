@@ -1,0 +1,9 @@
+# Retired. The Safety Net Simulator lives at https://www.mboldenchange.org/simulator
+# Every address on this old site forwards there permanently.
+# index.html (October 2026 build) stays in the repo as a rollback copy.
+
+[[redirects]]
+  from = "/*"
+  to = "https://www.mboldenchange.org/simulator"
+  status = 301
+  force = true
